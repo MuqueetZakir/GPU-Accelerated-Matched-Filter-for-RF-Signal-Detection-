@@ -1,0 +1,34 @@
+=== Advanced GPU: Thread Coarsening (factor=4) + Loop Unrolling ===
+Grid           : 1023 blocks x 256 threads
+Time elapsed   : 4.994 ms
+Throughput     : 429.59 GFLOPS
+Eff. bandwidth : 1718.36 GB/s
+Max error vs CPU: 1.002010e-01 (FAIL)
+
+=== Block Size Tuning Sweep ===
+Block Size      Time (ms)       GFLOPS          GB/s           
+----------      ---------       ------          ----           
+32              3.312           647.84          2591.35        
+64              3.210           668.30          2673.18        
+128             3.169           676.93          2707.73        
+256             3.149           681.34          2725.34        
+512             3.130           685.35          2741.39        
+
+=== CUDA Streams (overlap transfer + compute) ===
+Streams        : 4
+Time elapsed   : 5.325 ms
+Throughput     : 402.90 GFLOPS
+Eff. bandwidth : 1611.62 GB/s
+
+=== SNR Sweep — Detection Accuracy ===
+SNR (dB)     Detection Rate 
+--------     -------------- 
+-10.0        74.0           %
+-6.0         96.0           %
+-3.0         100.0          %
+0.0          100.0          %
+3.0          100.0          %
+6.0          100.0          %
+10.0         100.0          %
+15.0         100.0          %
+20.0         100.0          %
